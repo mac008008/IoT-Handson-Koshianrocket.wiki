@@ -52,8 +52,7 @@ Bluetooth Low Energy を搭載したiPhoneやiPod touch、iPadとダイレクト
 ####konasi.jsのiPhone /iPod touchへのインストール
 
 - Phoneアプリ「konashi.js」をAppleStoreから[**ダウンロード**](https://itunes.apple.com/jp/app/konashi.js-javascript-html/id652940096?mt=8)します。
-koshianをJavaScriptだけでコントロールすることができるようにするためのアプリが「konashi.js」です。
-複雑なアプリ開発なしに、すぐにkonashiを扱うことができます。koshianを制御する部分はJavaScript、ボタンなどの見た目はHTML/CSSで作ることができます。
+koshianをJavaScriptだけでコントロールすることができるようにするためのアプリが「konashi.js」です。複雑なアプリ開発なしに、すぐにkonashiを扱うことができます。koshianを制御する部分はJavaScript、ボタンなどの見た目はHTML/CSSで作ることができます。
 
 ![konashijs](https://koshianrocket.ds.jp-east.idcfcloud.com/konashijs.png)
 
