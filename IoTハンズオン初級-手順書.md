@@ -91,6 +91,7 @@ iOSがBLEデバイスを探します。配布されたKoshianのIDを選択し�
 ####jsdo.itのアカウントの作成
 
 最初にWebブラウザから[jsdo.it](http://jsdo.it/)にアカウントを作成しログインします。
+画面右上の"Create Account"を選んで、アカウントを作成してください。
 jsdoitは他のWebサービスのアカウントで簡単にログインする事が可能です
 
 ![](https://koshianrocket.ds.jp-east.idcfcloud.com/jsdoit_accoutn.png) 
