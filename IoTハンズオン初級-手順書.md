@@ -174,12 +174,13 @@ APIサービスを使用してmyThingに接続するサーバーにチャンネ�
 ####IDCFクラウドのログイン
 [**こちら**](https://account.idcfcloud.com/)にアクセスして、事前に登録しているIDとパスワードでログインします。 
 
+![](https://koshianrocket.ds.jp-east.idcfcloud.com/idcf_01.png)  
 
 ####クーポンコードの投入
 配布されたクーポンコードを登録します。3,000円分の無料利用が可能になります。 
 
 
-画面右上の"アカウント設定"を選択し、"クーポンコード"を選択します。 
+画面右上の**"アカウント設定"**を選択し、**"クーポンコード"**を選択します。 
 
 ![](https://koshianrocket.ds.jp-east.idcfcloud.com/coupon1.png)  
 
