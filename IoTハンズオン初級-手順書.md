@@ -79,7 +79,7 @@ iOSがBLEデバイスを探します。配布されたKoshianのIDを選択し�
 
 ####jsdo.itのサインアップと読み込み
 
-「konashi.js」を操作するプログラムはWebサービス「jsdo.it」で作成します。
+「konashi.js」を操作するプログラムはWebサービス[**「jsdo.it」**](http://jsdo.it/)で作成します。
 
 ![](https://koshianrocket.ds.jp-east.idcfcloud.com/jsdoit.png)
 
