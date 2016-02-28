@@ -51,7 +51,7 @@ Bluetooth Low Energy を搭載したiPhoneやiPod touch、iPadとダイレクト
 
 ####konasi.jsのiPhone /iPod touchへのインストール
 
-- Phoneアプリ「konashi.js」をAppleStoreからダンロードします。
+- Phoneアプリ「konashi.js」をAppleStoreからダウンロードします。
 koshianをJavaScriptだけでコントロールすることができるようにするためのアプリが「konashi.js」です。
 複雑なアプリ開発なしに、すぐにkonashiを扱うことができます。koshianを制御する部分はJavaScript、ボタンなどの見た目はHTML/CSSで作ることができます。
 
@@ -66,12 +66,12 @@ koshianとiOSはBluetoothで通信するためiPhoneの設定からBluetoothを�
 "konashi.js"を起動します。
 "User"を選択し、"ma6ato"と検索し、でてきたユーザーを選択してください。
 
-![](https://koshianrocket.ds.jp-east.idcfcloud.com/image1.PNG) 
+<img src="https://koshianrocket.ds.jp-east.idcfcloud.com/image1.PNG" width="320px">
 
 forked: Makey Eyes' Color Picker　を選択し、プログラムをロードします。
 
-![](https://koshianrocket.ds.jp-east.idcfcloud.com/image1 (1).PNG) 
-![](https://koshianrocket.ds.jp-east.idcfcloud.com/image1 (2).PNG) 
+<img src="https://koshianrocket.ds.jp-east.idcfcloud.com/image1 (1).PNG" width="320px">
+<img src="https://koshianrocket.ds.jp-east.idcfcloud.com/image1 (2).PNG" width="320px">
 
 iOSがBLEデバイスを探します。配布されたKoshianのIDを選択してください。
 
