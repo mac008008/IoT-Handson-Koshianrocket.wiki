@@ -112,7 +112,7 @@ jsdoitは他のWebサービスのアカウントで簡単にログインする�
 
 ####iOSからデバイス接続
 
-次にiPhoneの「konashi.js」を起動し「User」のボタンから「jsdo.it」で作成した自分のアカウントを検索します。
+次に**iPhone**の「konashi.js」を起動し「User」のボタンから「jsdo.it」で作成した自分のアカウントを検索します。
 
 ![](https://koshianrocket.ds.jp-east.idcfcloud.com/advance_03.png)
 
