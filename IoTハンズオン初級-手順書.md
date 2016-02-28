@@ -36,8 +36,7 @@ MYTG215A1215
 
 ### Koshian Rocket
 マクニカ社のBluetooth® SMARTモジュール「Koshian™」を搭載したラピッドプロトタイピング向け開発キットです。 
-Bluetooth Low Energy を搭載したiPhoneやiPod touch、iPadとダイレクトに通信を行え、簡単にデバイスの状態を変更したり、
-スマホを介してインターネットの様々なサービスと連携ができます。
+Bluetooth Low Energy を搭載したiPhoneやiPod touch、iPadとダイレクトに通信を行え、簡単にデバイスの状態を変更したり、スマホを介してインターネットの様々なサービスと連携ができます。
 
 ![構成](https://koshianrocket.ds.jp-east.idcfcloud.com/kousei.png)
 
@@ -53,8 +52,7 @@ Bluetooth Low Energy を搭載したiPhoneやiPod touch、iPadとダイレクト
 
 - Phoneアプリ「konashi.js」をAppleStoreからダンロードします。
 koshianをJavaScriptだけでコントロールすることができるようにするためのアプリが「konashi.js」です。
-複雑なアプリ開発なしに、すぐにkonashiを扱うことができます。
-koshianを制御する部分はJavaScript、ボタンなどの見た目はHTML/CSSで作ることができます。
+複雑なアプリ開発なしに、すぐにkonashiを扱うことができます。koshianを制御する部分はJavaScript、ボタンなどの見た目はHTML/CSSで作ることができます。
 
 ![konashijs](https://koshianrocket.ds.jp-east.idcfcloud.com/konashijs.png)
 
