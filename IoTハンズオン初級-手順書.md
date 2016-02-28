@@ -8,11 +8,13 @@
 マクニカ製の[Koshian](http://www.m-pression.com/ja/solutions/boards/koshian)をベースにしたIoT学習キット（Koshian Rocket）をつかい実習を行います。
 IoTの定義や各々の技術の話はせずに、実際にデバイスをスマホやクラウドにつなげ、他のサービスと連携する体験をしてもらうことを優先します。
 
-1. 大枠の構成について 
 1. Koshian Rocket（以下デバイス）のLEDをスマフォで操作する。
 1. デバイス上の光センサーのデータをスマートフォン上に表示します。
 1. 光センサーのデータをスマートフォン経由でIDCFクラウド上に送信します。
 1. myThingsを使い、光センサーの状況によって通知できるしくみをつくります。
+
+#### 構成 
+
 
 ### 準備の確認
 1. WiFiに接続されたPC
@@ -33,24 +35,12 @@ MYTG215A1215
 ### 注意事項
 1. キットの取り扱いについて
 
-
-## 大枠の構成
-　1. 全体構成
-
-
-　1. KoshianRocketについて
-
-
-　1. Konashi.jsについて
-
-
-　1. myThingsとIDCFチャンネルについて
-
-
 ## Koshian Rocket（以下デバイス）のLEDをスマフォで操作する。
 
 ### Koshian Rocket
-マクニカ社のBluetooth® SMARTモジュール「Koshian™」を搭載したラピッドプロトタイピング向け開発キットです。Bluetooth Low Energy を搭載したiPhoneやiPod touch、iPadとダイレクトに通信を行え、簡単に IoTを体験することができます。
+マクニカ社のBluetooth® SMARTモジュール「Koshian™」を搭載したラピッドプロトタイピング向け開発キットです。 
+Bluetooth Low Energy を搭載したiPhoneやiPod touch、iPadとダイレクトに通信を行え、簡単にデバイスの状態を変更したり、
+スマホを介してインターネットの様々なサービスと連携ができます。
 
 ![構成](https://koshianrocket.ds.jp-east.idcfcloud.com/kousei.png)
 
