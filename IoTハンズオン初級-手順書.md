@@ -1,4 +1,3 @@
-# IoTハンズオン初級　手順書
 
 ## 最初に
 
@@ -36,9 +35,10 @@ MYTG215A1215
 ### 構成について
 　1. 全体構成
 　1. KoshianRocketについて
+![構成](https://koshianrocket.ds.jp-east.idcfcloud.com/kousei.png)
 
-#### ハンズオンの
-  1. Node-REDへのアクセス
+#### サーバーの構築
+  1. 
   1. Hello World
   1. twitter情報の取得
   1. センサーデータの情報取得
