@@ -28,7 +28,7 @@ IoTの定義や各々の技術の話はせずに、実際にデバイスをス�
 MYTG215A1215
 
 ### 貸与品の確認
-1. 照度センサー
+1. 光センサー
 
 ### 注意事項
 1. キットの取り扱いについて
@@ -90,17 +90,17 @@ iOSがBLEデバイスを探します。配布されたKoshianのIDを選択し�
 
 ####jsdo.itのアカウントの作成
 
-最初にWebブラウザから[jsdo.it](http://jsdo.it/)にアカウントを作成しログインします。
-画面右上の"Create Account"を選んで、アカウントを作成してください。
-jsdoitは他のWebサービスのアカウントで簡単にログインする事が可能です
+最初にWebブラウザから[jsdo.it](http://jsdo.it/)にアカウントを作成しログインします。 
+画面右上の"Create Account"を選んで、アカウントを作成してください。 
+jsdoitは他のWebサービスのアカウントで簡単にログインする事が可能です。 
 
 ![](https://koshianrocket.ds.jp-east.idcfcloud.com/jsdoit_accoutn.png) 
 
 
 ####サンプルコードにアクセス、フォーク
 
-PCで(サンプル)[http://jsdo.it/idcfchannel/Ow9J]にアクセスします。
-これがmyThingsをはじめようキット(Konashi Edition)（※リンク未設定）サンプルコードになります。
+**PC**から(**サンプル**)[http://jsdo.it/idcfchannel/Ow9J]　にアクセスします。
+これがサンプルコードになります。
 
 早速、自身でサンプルコードを編集できるようにフォークしましょう。
 
