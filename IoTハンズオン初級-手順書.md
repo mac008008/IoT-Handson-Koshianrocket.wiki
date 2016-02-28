@@ -5,11 +5,13 @@
 自作デバイスをクラウドに接続する体験をとおして、IoTの世界を体験します。
 
 ### 内容
-マクニカ製の[Koshian](http://www.m-pression.com/ja/solutions/boards/koshian)をベースにしたIoT学習キットをつかい、以下の実習を行います。
-1. 大枠の構成のはなし (IoTとは？みたいなはなしはあまりしません)
-1. Koshian Rocket（以下デバイス）と接続するクラウドサーバを構築します。
-1. スマートフォンからデバイスのLEDの制御をします。
-1. デバイス上の光センサーのデータをクラウドへ送り、スマートフォン上に表示します。
+マクニカ製の[Koshian](http://www.m-pression.com/ja/solutions/boards/koshian)をベースにしたIoT学習キット（Koshian Rocket）をつかい実習を行います。
+IoTの定義や各々の技術の話はせずに、実際にデバイスをスマホやクラウドにつなげ、他のサービスと連携する体験をしてもらうことを優先します。
+
+1. 大枠の構成について 
+1. Koshian Rocket（以下デバイス）のLEDをスマフォで操作する。
+1. デバイス上の光センサーのデータをスマートフォン上に表示します。
+1. 光センサーのデータをスマートフォン経由でIDCFクラウド上に送信します。
 1. myThingsを使い、光センサーの状況によって通知できるしくみをつくります。
 
 ### 準備の確認
@@ -32,28 +34,103 @@ MYTG215A1215
 1. キットの取り扱いについて
 
 
-### 構成について
+## 大枠の構成
 　1. 全体構成
+
+
 　1. KoshianRocketについて
+
+
+　1. Konashi.jsについて
+
+
+　1. myThingsとIDCFチャンネルについて
+
+
+## Koshian Rocket（以下デバイス）のLEDをスマフォで操作する。
+
+### Koshian Rocket
+マクニカ社のBluetooth® SMARTモジュール「Koshian™」を搭載したラピッドプロトタイピング向け開発キットです。Bluetooth Low Energy を搭載したiPhoneやiPod touch、iPadとダイレクトに通信を行え、簡単に IoTを体験することができます。
+
 ![構成](https://koshianrocket.ds.jp-east.idcfcloud.com/kousei.png)
 
-#### サーバーの構築
-  1. 
-  1. Hello World
-  1. twitter情報の取得
-  1. センサーデータの情報取得
-  1. MQTTで天気情報を取得、メールかtwitterで通知
-  1. データの保管
+### 単体動作確認
+1. デバイスにKoshianを接続
+1. ボタン電池をいれる
 
-### 環境削除、停止
-  1. サーバの停止
-  1. サーバの削除
-  
-  
+![](https://koshianrocket.ds.jp-east.idcfcloud.com/konashi_rocket03.png)
 
-## 環境構築
+### konashi.jsをつかってLEDを操作する
 
-### 1. VMを作成する
+1. konasi.jsのiPhone /iPod touchへのインストール
+
+- Phoneアプリ「konashi.js」をAppleStoreからダンロードします。
+koshianをJavaScriptだけでコントロールすることができるようにするためのアプリが「konashi.js」です。
+複雑なアプリ開発なしに、すぐにkonashiを扱うことができます。
+koshianを制御する部分はJavaScript、ボタンなどの見た目はHTML/CSSで作ることができます。
+
+![konashijs](https://koshianrocket.ds.jp-east.idcfcloud.com/konashijs.png)
+
+koshianとiOSはBluetoothで通信するためiPhoneの設定からBluetoothをオンにします。
+
+![](https://koshianrocket.ds.jp-east.idcfcloud.com/iphone-bluetooth-ios8.png)
+
+1. jsdo.itの読み込み
+
+「konashi.js」を操作するプログラムはWebサービス「jsdo.it」で作成します。
+
+![](https://koshianrocket.ds.jp-east.idcfcloud.com/jsdoit.png)
+
+jsdo.it とは？
+
+「jsdo.it」はWEBデザイナー、マークアップエンジニア、JavaScriptエンジニアといったフロントエンドエンジニアのための、コードコミュニティです。 書いたその場で動かせるオンラインエディターだから、コードはWeb上に保存、作品として公開できます。技術に自信がなくても大丈夫！共有されているコードをアレンジして、最先端のテクニックを手に入れましょう。
+
+最初にWebブラウザから「jsdo.it」にアカウントを作成しログインします。（jsdoitは他のWebサービスのアカウントで簡単にログインする事が可能です）
+
+jsdo.itのアカウントの作成
+
+「jsdo.it」にはフォークと言う「別のユーザーが公開しているソースコードを自分なりのアレンジを加えて新しい作品をつくる機能（勿論そのまま使ってもOKです！）」があります。
+
+さっそくIDCF公式アカウントが公開しているサンプルコードにアクセスしてみます。（下記のリンクをクリック）
+
+IDCF公式サンプルプログラム「Koshian Rocket」
+ 「Koshian Rocket」
+
+これがmyThingsをはじめようキット(Konashi Edition)（※リンク未設定）サンプルコードになります。
+
+早速フォークしましょう。
+
+ 「koshian Rocket」をフォーク
+
+フォークすると対象のソースコードの中が確認できます。自分なりのアレンジを加える場合はここでソースコードの改変を行います。今回は何も変更せずに「FinishEditing」ボタンを押して終了します。
+
+ 今回は何も変更せずに「FinishEditing」ボタンを押して終了します。
+
+iOSからデバイス接続
+
+次にiPhoneの「konashi.js」を起動し「User」のボタンから「jsdo.it」で作成した自分のアカウントを検索します。
+
+ アカウントの検索
+
+自分のアカウントを選択すると、先ほどWeb上でフォークしたソースコード「forked:Koshian Rocket」が表示されます。選択して実行してみましょう
+
+ フォークしたプログラムの実行
+
+koshianを操作する
+
+アプリが正常に起動するとボタンが一つだけ表示される画面が出ます。「Find Rocket」ボタンを押すと自動的に周囲にある電源が入ったkoshianを探します。
+
+ 周囲のkoshianが自動検索されます
+
+接続に成功するとアプリの画面が表示されます。
+
+ LEDの操作を実行
+
+スイッチの操作に応じてLEDが点灯すれば成功です！
+
+
+
+
   作成VMは以下の通り  
   :warning: 途中でDownloadした秘密鍵をかならず保管しておいてください。  
 
