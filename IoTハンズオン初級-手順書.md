@@ -130,7 +130,7 @@ jsdoitは他のWebサービスのアカウントで簡単にログインする�
 
 接続に成功するとアプリの画面が表示されます。
 
-![](https://koshianrocket.ds.jp-east.idcfcloud.com/advance_04b.png) 
+![](https://koshianrocket.ds.jp-east.idcfcloud.com/advance_04.png) 
 
 スイッチの操作に応じてLEDが点灯すれば成功です！
 
@@ -153,7 +153,7 @@ konashiと光センサーの接続には[**Grove光センサー**](https://www.s
 
 再び「forked:Koshian Rocket」を選択し、konashiと接続します。光センサーが正しく接続されていれば「光センサー：アナログ値」に数値が表示されます。センサーを手で握るなど「影を作る」と数値が上下しますので試してみてください。 
 
-![](https://koshianrocket.ds.jp-east.idcfcloud.com/advance_05.png) 
+![](https://koshianrocket.ds.jp-east.idcfcloud.com/advance_06.png) 
 
 光センサーとの接続はこれだけです。簡単ですね。 
 
