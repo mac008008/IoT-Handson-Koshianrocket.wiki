@@ -6,12 +6,13 @@
 IoTの定義や各々の技術の話はせずに、実際にデバイスをスマホやクラウドにつなげ、他のサービスと連携する体験をしてもらうことを優先します。
 
 1. Koshian Rocket（以下デバイス）のLEDをスマフォで操作する。
-1. デバイス上の光センサーのデータをスマートフォン上に表示します。
+1. デバイス上の光センサーのデータをスマートフォン上に表示する。
 1. 光センサーのデータをスマートフォン経由でIDCFクラウド上に送信します。
 1. myThingsを使い、光センサーの状況によって通知できるしくみをつくります。
 
 ### 構成 
 
+![](https://koshianrocket.ds.jp-east.idcfcloud.com/archi.png)
 
 ### 準備の確認
 1. WiFiに接続されたPC
@@ -60,6 +61,11 @@ koshianとiOSはBluetoothで通信するためiPhoneの設定からBluetoothを�
 
 ![](https://koshianrocket.ds.jp-east.idcfcloud.com/iphone-bluetooth-ios8.png)
 
+
+####LED制御プログラムの呼び出し
+デバイス上の光センサーのデータをスマートフォン上に表示します。
+
+###デバイス上の光センサーのデータをスマートフォン上に表示
 
 ####jsdo.itのサインアップと読み込み
 
