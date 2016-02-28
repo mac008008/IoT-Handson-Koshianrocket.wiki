@@ -63,7 +63,18 @@ koshianとiOSはBluetoothで通信するためiPhoneの設定からBluetoothを�
 
 
 ####LED制御プログラムの呼び出し
-デバイス上の光センサーのデータをスマートフォン上に表示します。
+"konashi.js"を起動します。
+"User"を選択し、"ma6ato"と検索し、でてきたユーザーを選択してください。
+
+![](https://koshianrocket.ds.jp-east.idcfcloud.com/image1.PNG) 
+
+forked: Makey Eyes' Color Picker　を選択し、プログラムをロードします。
+
+![](https://koshianrocket.ds.jp-east.idcfcloud.com/image1 (1).PNG) 
+![](https://koshianrocket.ds.jp-east.idcfcloud.com/image1 (2).PNG) 
+
+iOSがBLEデバイスを探します。配布されたKoshianのIDを選択してください。
+
 
 ###デバイス上の光センサーのデータをスマートフォン上に表示
 
