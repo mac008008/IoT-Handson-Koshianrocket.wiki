@@ -75,26 +75,26 @@ koshianとiOSはBluetoothで通信するためiPhoneの設定からBluetoothを�
 
 ![](https://koshianrocket.ds.jp-east.idcfcloud.com/iphone-bluetooth-ios8.png)
 
-1. jsdo.itの読み込み
+
+1. jsdo.itのサインアップと読み込み
 
 「konashi.js」を操作するプログラムはWebサービス「jsdo.it」で作成します。
 
 ![](https://koshianrocket.ds.jp-east.idcfcloud.com/jsdoit.png)
 
-jsdo.it とは？
+####jsdo.it とは？
 
 「jsdo.it」はWEBデザイナー、マークアップエンジニア、JavaScriptエンジニアといったフロントエンドエンジニアのための、コードコミュニティです。 書いたその場で動かせるオンラインエディターだから、コードはWeb上に保存、作品として公開できます。技術に自信がなくても大丈夫！共有されているコードをアレンジして、最先端のテクニックを手に入れましょう。
 
 最初にWebブラウザから「jsdo.it」にアカウントを作成しログインします。（jsdoitは他のWebサービスのアカウントで簡単にログインする事が可能です）
 
-jsdo.itのアカウントの作成
+####jsdo.itのアカウントの作成
 
 「jsdo.it」にはフォークと言う「別のユーザーが公開しているソースコードを自分なりのアレンジを加えて新しい作品をつくる機能（勿論そのまま使ってもOKです！）」があります。
 
-さっそくIDCF公式アカウントが公開しているサンプルコードにアクセスしてみます。（下記のリンクをクリック）
+####サンプルコードにアクセス
 
-IDCF公式サンプルプログラム「Koshian Rocket」
- 「Koshian Rocket」
+(サンプル)[http://jsdo.it/idcfchannel/Ow9J]
 
 これがmyThingsをはじめようキット(Konashi Edition)（※リンク未設定）サンプルコードになります。
 
