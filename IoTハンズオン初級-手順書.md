@@ -162,24 +162,30 @@ konashiと光センサーの接続には[**Grove光センサー**](https://www.s
 次に取得した照度データをmyThingsで使用するには事前にIDCFクラウドサーバーの準備が必要です。 
 APIサービスを使用してmyThingに接続するサーバーにチャンネル（窓口）を簡単に作成する事ができます。順を追って準備してみましょう。
 
-![](https://koshianrocket.ds.jp-east.idcfcloud.com/mythingsfigure.jpg) 
+
+![](https://koshianrocket.ds.jp-east.idcfcloud.com/mythingsfigure.jpg)  
+ 
+
 
 ####IDCFクラウドのサインアップ（本日はとばします）
 今回は事前にサインアップがすんでいる想定なので、こちらのハンズオンは行いません。
 詳細な手順は[**こちら**](http://www.idcf.jp/cloud/order.html)を参照ください。
 
 ####IDCFクラウドのログイン
-[**こちら**](https://account.idcfcloud.com/)にアクセスして、事前に登録しているIDとパスワードでログインします。
+[**こちら**](https://account.idcfcloud.com/)にアクセスして、事前に登録しているIDとパスワードでログインします。 
+
 
 ####クーポンコードの投入
-配布されたクーポンコードを登録します。
-3,000円分の無料利用が可能になります。
+配布されたクーポンコードを登録します。3,000円分の無料利用が可能になります。 
 
-画面右上の"アカウント設定"を選択し、"クーポンコード"を選択します。
+
+画面右上の"アカウント設定"を選択し、"クーポンコード"を選択します。 
+
 ![](https://koshianrocket.ds.jp-east.idcfcloud.com/coupon1.png)  
-![](https://koshianrocket.ds.jp-east.idcfcloud.com/coupon2.png) 
 
-"クーポンコード"として、MYTG215A1215と入力。 
+![](https://koshianrocket.ds.jp-east.idcfcloud.com/coupon2.png)  
+
+"クーポンコード"として、**MYTG215A1215**と入力。 
 3,000円分のクーポンが登録されたことを確認してください。 
 
 ![](https://koshianrocket.ds.jp-east.idcfcloud.com/coupon3.png) 
