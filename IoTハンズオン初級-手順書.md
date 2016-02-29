@@ -259,9 +259,9 @@ IDCFクラウドサービスにログイン後、メインメニューから「�
 #### myThingsの設定
 
 指定した条件時に起動する処理をmyThingsで設定してみましょう。
-(**myThingsアプリ**)[https://itunes.apple.com/jp/app/id987874862]を立ち上げます。 
+[**myThingsアプリ**](https://itunes.apple.com/jp/app/id987874862)を立ち上げます。 
  
-事前にmyThingsアプリにIDCFサーバーとの認証連携設定をする必要があります。詳しい手順は(「myThingsをはじめよう：サーバーの準備・認証 -IDCFを認証する-」)[http://www.idcf.jp/cloud/iot/detail01.html#post02-04]をご参照ください。  
+事前にmyThingsアプリにIDCFサーバーとの認証連携設定をする必要があります。詳しい手順は[**「myThingsをはじめよう：サーバーの準備・認証 -IDCFを認証する-」**](http://www.idcf.jp/cloud/iot/detail01.html#post02-04)をご参照ください。  
  
 ![](https://koshianrocket.ds.jp-east.idcfcloud.com/mything_00.png) 
 
@@ -314,7 +314,12 @@ conn.data({
 
 
 #### サーバの停止、削除  
-1. [IDCFクラウドコンソール](https://account.idcfcloud.com/) から、西日本リージョン > コンピューティングを選択。  
+1. [**IDCFクラウドコンソール**](https://account.idcfcloud.com/) から、西日本リージョン > コンピューティングを選択。  
 1. 仮想マシンを選択。  
 1. 該当サーバの停止、削除を行います。  
 *停止ではDiskの課金はとまりません。完全に課金を止めたい場合は削除してください。 
+
+#### IPアドレスの解放
+1. [**IDCFクラウドコンソール**](https://account.idcfcloud.com/) から、西日本リージョン > IPアドレスを選択。  
+1. NATの表示部分に自身で設定したホスト名と同一の名前があるIPアドレスを選択。
+1. 該当IPアドレスを"解放"してください。  
