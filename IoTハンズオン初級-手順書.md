@@ -63,7 +63,7 @@ koshianとiOSはBluetoothで通信するためiPhoneの設定からBluetoothを�
 
 ####LED制御プログラムの呼び出し
 "konashi.js"を起動します。
-"User"を選択し、"ma6ato"と検索し、でてきたユーザーを選択してください。
+"User"を選択し、"idcfchannel"と検索し、でてきたユーザーを選択してください。
 
 <img src="https://koshianrocket.ds.jp-east.idcfcloud.com/image1.PNG" width="320px">
 
