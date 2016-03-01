@@ -23,9 +23,7 @@ IoTの定義や各々の技術の話はせずに、実際にデバイスをス�
 1. Koshian Rocket
 1. Konashi
 1. ボタン電池
-1. [アンケート](http://goo.gl/forms/kGahWa4zDS)
 1. クーポンコード
-MYTG215A1215
 
 ### 貸与品の確認
 1. 光センサー
