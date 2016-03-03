@@ -23,7 +23,7 @@ IoTの定義や各々の技術の話はせずに、実際にデバイスをス�
 1. Koshian Rocket
 1. Konashi
 1. ボタン電池
-1. クーポンコード
+1. [クーポンコード](http://www.idcf.jp/cloud/iot/)
 
 ### 貸与品の確認
 1. 光センサー
@@ -184,8 +184,9 @@ APIサービスを使用してmyThingに接続するサーバーにチャンネ�
 
 ![](https://koshianrocket.ds.jp-east.idcfcloud.com/coupon2.png)  
 
-"クーポンコード"として、**MYTG215A1215**と入力。 
-3,000円分のクーポンが登録されたことを確認してください。 
+"クーポンコード"を入力。有効になったかを確認ください。
+クーポンは[こちらから](http://www.idcf.jp/cloud/iot/)取得。
+*クーポン配布期間がおわる可能性があります。
 
 ![](https://koshianrocket.ds.jp-east.idcfcloud.com/coupon3.png) 
 
