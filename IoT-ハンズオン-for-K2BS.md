@@ -31,8 +31,11 @@ Bluetooth Low Energy を搭載したiPhoneやiPod touch、iPadとダイレクト
 ![構成](https://koshianrocket.ds.jp-east.idcfcloud.com/kousei.png)
 
 ### 単体動作確認
-1. デバイスにKoshianを接続
 1. ボタン電池をいれる
+LEDが点灯します。
+
+1. デバイスにKoshianを接続
+LEDが消灯します。
 
 ![](https://koshianrocket.ds.jp-east.idcfcloud.com/konashi_rocket03.png)
 
