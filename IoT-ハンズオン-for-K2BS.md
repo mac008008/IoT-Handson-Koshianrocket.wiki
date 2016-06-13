@@ -146,16 +146,7 @@ koshian rocketのプログラムに、クラウドの情報を追加すること
  
 最初に取得したYahoo IDを入力してください。
 
-画面右上の"➕"を選択してください。
-
-myThingsアプリでmyThingsとIDCFチャンネルの認証連携設定をする必要があります。
- 
-![](https://koshianrocket.ds.jp-east.idcfcloud.com/mything_00.png) 
-
-- IPアドレス メールに記載されているIPアドレスを入力
-- 認証token  メールに記載されている**(keyword : owner)**のtokenを入力。（似たようなものが多いので注意）
-
-認証が完了したらホーム画面から右上のプラスボタンをタップします。 
+ホーム画面から右上のプラスボタンをタップします。 
 
 ![](https://koshianrocket.ds.jp-east.idcfcloud.com/mything_01.png) 
 
@@ -163,6 +154,14 @@ myThingsアプリでmyThingsとIDCFチャンネルの認証連携設定をする
 
 ![](https://koshianrocket.ds.jp-east.idcfcloud.com/mything_02.png) 
  
+myThingsアプリでmyThingsとIDCFチャンネルの認証連携設定をする必要があります。
+ 
+![](https://koshianrocket.ds.jp-east.idcfcloud.com/mything_00.png) 
+
+- IPアドレス メールに記載されているIPアドレスを入力
+- 認証token  メールに記載されている**(keyword : owner)**のtokenを入力。（似たようなものが多いので注意）
+
+
 - トリガー IDCFとの連携では５種類のトリガー（連携条件）が指定できます。今回は前項で設定した「trigger-1」を使用します。
 - アクション トリガーを満たした時に行う動きになります。今回は最もシンプルな「プッシュ通知」にします。メッセージは任意な物も可能ですが今回は候補から選択できる「text1」「text2」を選択します 
 
