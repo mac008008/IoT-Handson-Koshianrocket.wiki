@@ -22,6 +22,12 @@ IoTの定義や各々の技術の話はせずに、実際にデバイスをス�
 1. iPhone, iPod touch　（講師準備）
 1. IDCFクラウドのIDとパスワード　（講師準備）
 
+## 事前準備
+
+#### Yahoo IDを取得する。
+チーム内で代表でYahoo IDを取得してください。
+http://id.yahoo.co.jp/start/registration.html
+
 ## Koshian Rocket（以下デバイス）のLEDをスマフォで操作する。
 
 ### Koshian Rocket
@@ -111,15 +117,11 @@ koshian rocketのプログラムに、クラウドの情報を追加すること
 - デバイス 接続のON/OFFです。 
 
 デバイス項目のスイッチをONにすると**「READY!」**状態になり接続が完了します。 
+クラウド上に転送されたデータをもとに、明るさのグラフが表示されます。
 
-### 暗くなると、myThingsを利用してメールに通知する。
+## 一定値より暗くなると、myThingsを利用してメールに通知する。
 
 光のレベルが"3"以下になると、メールに仕組みを作ります。
-
-#### Yahoo IDを取得する。
-
-代表でYahoo IDを取得してください。
-http://id.yahoo.co.jp/start/registration.html
 
 #### myThingsに通知する条件を設定する。
 
@@ -142,7 +144,11 @@ http://id.yahoo.co.jp/start/registration.html
 指定した条件時に起動する処理をmyThingsで設定してみましょう。
 [**myThingsアプリ**](https://itunes.apple.com/jp/app/id987874862)を立ち上げます。 
  
-事前にmyThingsアプリにIDCFサーバーとの認証連携設定をする必要があります。詳しい手順は[**「myThingsをはじめよう：サーバーの準備・認証 -IDCFを認証する-」**](http://www.idcf.jp/cloud/iot/detail01.html#post02-04)をご参照ください。  
+最初に取得したYahoo IDを入力してください。
+
+画面右上の"➕"を選択してください。
+
+myThingsアプリでmyThingsとIDCFチャンネルの認証連携設定をする必要があります。
  
 ![](https://koshianrocket.ds.jp-east.idcfcloud.com/mything_00.png) 
 
