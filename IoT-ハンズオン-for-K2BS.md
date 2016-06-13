@@ -98,14 +98,15 @@ koshian rocketのプログラムに、クラウドの情報を追加すること
 
 ![](https://koshianrocket.ds.jp-east.idcfcloud.com/advance_06.png)  
 
-- IP Address 「IDCFチャンネルをインストールしました」メールに記載されているIPアドレスを入力 
+配布した資料を参考に設定を入力します。
+- IP Address 
 - Port 3030番 
 - trigger 処理発動となるトリガーのIDです。「trigger-1」を選択 
 - User サーバーにログインするID です。「idcf」と入力してください。 
-- Password サーバーにログインするパスワードです。 メールに記載されている「BASIC認証Password」を入力してください。 
+- Password サーバーにログインするパスワードです。 資料に記載されている「Password」を入力してください。 
 - デバイス 接続のON/OFFです。 
 
-デバイス項目のスイッチをONにすると「READY!」状態になり接続が完了します。 
+デバイス項目のスイッチをONにすると**「READY!」**状態になり接続が完了します。 
 
 #### myThingsに通知する条件を設定する。
 
