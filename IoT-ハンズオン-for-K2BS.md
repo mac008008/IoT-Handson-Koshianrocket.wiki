@@ -26,7 +26,12 @@ IoTの定義や各々の技術の話はせずに、実際にデバイスをス�
 
 #### Yahoo IDを取得する。
 チーム内で代表でYahoo IDを取得してください。
+アプリとの認証につかうだけなので、手持ちのIDとパスワードでも大丈夫です。
 http://id.yahoo.co.jp/start/registration.html
+
+#### Gmail IDを取得する。
+チーム内で代表でYahoo IDを取得してください。
+メールを送付するだけの目的なので、手持ちのIDとパスワードでも大丈夫です。
 
 ## Koshian Rocket（以下デバイス）のLEDをスマフォで操作する。
 
@@ -151,16 +156,21 @@ koshian rocketのプログラムに、クラウドの情報を追加すること
 ![](https://koshianrocket.ds.jp-east.idcfcloud.com/mything_01.png) 
 
 組み合わせ作成画面ではトリガーとアクションのチャンネルをプラスボタンをタップして選択します。 
+今回はトリガーは"IDCF"を選びます。
 
-![](https://koshianrocket.ds.jp-east.idcfcloud.com/mything_02.png) 
- 
-myThingsアプリでmyThingsとIDCFチャンネルの認証連携設定をする必要があります。
+チャンネルの初回登録には、認証連携設定をする必要があります。
+"IDCF"の登録方法は以下のとおりです。
  
 ![](https://koshianrocket.ds.jp-east.idcfcloud.com/mything_00.png) 
 
 - IPアドレス メールに記載されているIPアドレスを入力
 - 認証token  メールに記載されている**(keyword : owner)**のtokenを入力。（似たようなものが多いので注意）
 
+アクションは"Gmail"を選びます。
+"Gmail"の登録方法は以下のとおりです。
+
+![](https://koshianrocket.ds.jp-east.idcfcloud.com/mything_02.png) 
+ 
 
 - トリガー IDCFとの連携では５種類のトリガー（連携条件）が指定できます。今回は前項で設定した「trigger-1」を使用します。
 - アクション トリガーを満たした時に行う動きになります。今回は最もシンプルな「プッシュ通知」にします。メッセージは任意な物も可能ですが今回は候補から選択できる「text1」「text2」を選択します 
