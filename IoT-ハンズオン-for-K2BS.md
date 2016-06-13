@@ -116,6 +116,11 @@ koshian rocketのプログラムに、クラウドの情報を追加すること
 
 光のレベルが"3"以下になると、メールに仕組みを作ります。
 
+#### Yahoo IDを取得する。
+
+代表でYahoo IDを取得してください。
+http://id.yahoo.co.jp/start/registration.html
+
 #### myThingsに通知する条件を設定する。
 
 光センサーの状態によって、IDCFチャンネルサーバ経由でmyThingsへ通知する連携条件（トリガー）の設定をします。
