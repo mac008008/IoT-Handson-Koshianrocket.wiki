@@ -50,7 +50,7 @@ koshianをJavaScriptだけでコントロールすることができるように
 "konashi.js"を起動します。
 "User"を選択し、"idcfchannel"と検索し、でてきたユーザーを選択してください。
 
-<img src="https://koshianrocket.ds.jp-east.idcfcloud.com/image1.PNG" width="320px">
+<img src="https://koshianrocket.ds.jp-east.idcfcloud.com/image5.PNG" width="320px">
 
 「forked:Koshian Rocket」が表示されます。選択して実行してみましょう
 
